@@ -1,0 +1,66 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="32" y1="2" x2="32" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38C8FF"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="fur" x1="32" y1="14" x2="32" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A6E8FF"/>
+      <stop offset="52%" stop-color="#4EC7FF"/>
+      <stop offset="100%" stop-color="#1EA4EA"/>
+    </linearGradient>
+    <linearGradient id="earPink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFD1DC"/>
+      <stop offset="100%" stop-color="#FB7185"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded Sky Badge -->
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg)"/>
+  <path d="M18 4.5 H46 C53.5 4.5 59.5 10.5 59.5 18 V20 C59.5 12.5 53.5 7 46 7 H18 C10.5 7 4.5 12.5 4.5 20 V18 C4.5 10.5 10.5 4.5 18 4.5 Z" fill="#FFFFFF" opacity="0.26"/>
+
+  <!-- Cat Ears -->
+  <path d="M13 30 C11.5 20.5 12 12 16 10 C19.5 8.5 25.5 14 28.5 20 Z" fill="url(#fur)" stroke="#085C91" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M16 26.5 C15.2 20.5 15.6 15.2 17.5 14 C19.5 13 23.2 16.5 25 20.5 Z" fill="url(#earPink)"/>
+  <path d="M51 30 C52.5 20.5 52 12 48 10 C44.5 8.5 38.5 14 35.5 20 Z" fill="url(#fur)" stroke="#085C91" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M48 26.5 C48.8 20.5 48.4 15.2 46.5 14 C44.5 13 40.8 16.5 39 20.5 Z" fill="url(#earPink)"/>
+
+  <!-- Cat Head -->
+  <ellipse cx="32" cy="36.5" rx="22" ry="18.5" fill="url(#fur)" stroke="#085C91" stroke-width="2.4"/>
+
+  <!-- Crown Specular Sheen -->
+  <ellipse cx="24" cy="23.5" rx="7.5" ry="2.6" fill="#E4F7FF" opacity="0.72"/>
+
+  <!-- Forehead Tabby M Stripes -->
+  <path d="M32 19 C30.8 22 30.8 25.2 32 27.4 C33.2 25.2 33.2 22 32 19 Z" fill="#085C91" opacity="0.82"/>
+  <path d="M25.6 20.2 C25.2 22.8 26.2 25.4 27.8 27 C28.2 24.4 27.6 21.8 25.6 20.2 Z" fill="#085C91" opacity="0.82"/>
+  <path d="M38.4 20.2 C38.8 22.8 37.8 25.4 36.2 27 C35.8 24.4 36.4 21.8 38.4 20.2 Z" fill="#085C91" opacity="0.82"/>
+
+  <!-- Cheek Stripes -->
+  <path d="M12.2 35 Q15.2 35.6 17.4 36.8 M13 40.2 Q15.8 40.6 17.8 41.4" stroke="#085C91" stroke-width="2" stroke-linecap="round" opacity="0.68"/>
+  <path d="M51.8 35 Q48.8 35.6 46.6 36.8 M51 40.2 Q48.2 40.6 46.2 41.4" stroke="#085C91" stroke-width="2" stroke-linecap="round" opacity="0.68"/>
+
+  <!-- Creamy Muzzle -->
+  <ellipse cx="32" cy="44.2" rx="10.2" ry="6.4" fill="#F5FBFF"/>
+
+  <!-- Rosy Blushes -->
+  <ellipse cx="18.2" cy="42" rx="4.2" ry="2.5" fill="#FDA4AF" opacity="0.72"/>
+  <ellipse cx="45.8" cy="42" rx="4.2" ry="2.5" fill="#FDA4AF" opacity="0.72"/>
+
+  <!-- Sparkling Eyes -->
+  <circle cx="23" cy="35" r="5.4" fill="#0E203E"/>
+  <path d="M19.5 37.4 A4.4 4.4 0 0 0 26.5 37.4 A4.8 4.8 0 0 1 19.5 37.4 Z" fill="#4FD1FF" opacity="0.85"/>
+  <circle cx="21.4" cy="32.9" r="2.0" fill="#FFFFFF"/>
+  <circle cx="25.0" cy="36.8" r="0.9" fill="#FFFFFF"/>
+
+  <circle cx="41" cy="35" r="5.4" fill="#0E203E"/>
+  <path d="M37.5 37.4 A4.4 4.4 0 0 0 44.5 37.4 A4.8 4.8 0 0 1 37.5 37.4 Z" fill="#4FD1FF" opacity="0.85"/>
+  <circle cx="39.4" cy="32.9" r="2.0" fill="#FFFFFF"/>
+  <circle cx="43.0" cy="36.8" r="0.9" fill="#FFFFFF"/>
+
+  <!-- Pink Heart Nose -->
+  <path d="M32 43.2 C30.6 42.5 29.2 41.4 29.4 40.2 C29.6 39.2 31 39.2 32 40.1 C33 39.2 34.4 39.2 34.6 40.2 C34.8 41.4 33.4 42.5 32 43.2 Z" fill="#FB7185"/>
+
+  <!-- Happy :3 Cat Smile -->
+  <path d="M32 43 V44.8 M27.2 45.1 Q29.6 48 32 44.8 Q34.4 48 36.8 45.1" stroke="#0F2744" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

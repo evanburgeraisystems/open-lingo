@@ -1,0 +1,31 @@
+# Environment secrets
+.env
+.env.local
+.env.*.local
+agent/.env
+agent/.env.local
+web/.env
+web/.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+agent/.venv/
+.pytest_cache/
+*.egg-info/
+
+# Node / Next.js
+node_modules/
+web/node_modules/
+web/.next/
+web/out/
+npm-debug.log*
+pnpm-debug.log*
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
